@@ -10,7 +10,7 @@ Accuracy of authorship tracking
 
 ## Longitudinal applied research protocol (candidate, 2026-12-05)
 
-Research anchor: [MR3-RD-METADATA-SOVEREIGNTY-001](https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/main/research-discovery/requests/metadata-sovereignty.json). Reuse its quarterly research monitoring and human-review boundary; this protocol is not a new evidence intake system.
+Research anchor: the governed research evidence programme. Use quarterly research monitoring and human review; this protocol is not a new evidence intake system.
 
 Implementation anchor: [Rollo's World case study](../02_background_research/case-studies.md#rollos-world--integrated-heritage-archive). Family authority and item-level rights remain with the source owners. The research repository does not acquire publication, commercial or product authority.
 
@@ -38,7 +38,7 @@ Candidate mappings for review: W3C PROV for derivation and agents; Dublin Core f
 
 ### Federated consumption
 
-MR3 owns research evidence; implementation owners own archival evidence and rights; existing Core and Pilots controls should consume approved measurement definitions by reference, not duplicate evidence. Public dissemination may report reviewed aggregate findings and cite approved sources only. No private product dependency, automatic cross-visibility sync or protected schema change is authorised by this protocol.
+Research evidence remains with its authorised custodians; implementation owners retain archival evidence and rights. Approved measurement definitions may be consumed by reference without duplicating restricted evidence. Public dissemination may report reviewed aggregate findings and cite approved sources only. No private product dependency, automatic cross-visibility sync or protected schema change is authorised by this protocol.
 
 
 ### Comparative implementation: McLoughlin.world
@@ -53,7 +53,7 @@ MR3 owns research evidence; implementation owners own archival evidence and righ
 | [Taxonomy for Recognising Extraction](https://www.mcloughlin.world/glossaries/taxonomy-for-recognising-extraction/) | Candidate recognition of extraction and displaced authority |
 | [Citation](https://github.com/EduLinked-coder/McLoughlin.World/blob/main/CITATION.cff) and [publication verification](https://github.com/EduLinked-coder/McLoughlin.World/blob/main/docs/website/verification-status.json) | Reuse versioned citation and source-owned verification evidence |
 
-Compare semantic knowledge publication with family-led heritage preservation in Rollo's World under MR3-RD-METADATA-SOVEREIGNTY-001. Apply common attribution, provenance, identity accuracy, correction and accessibility measures, with separate denominators and context-specific narrative indicators. For McLoughlin.world, assess author-attributed concept retrieval and canonical identifier resolution; for Rollo's World, assess family-authorised narrative retrieval and item-level provenance. Do not pool incompatible measures or infer causation. Record release version, query conditions, evidence date and review status. Existing glossary terms remain source-owned; mappings are candidate analytical references, not equivalence assertions or automatic harm determinations.
+Compare semantic knowledge publication with family-led heritage preservation in Rollo's World under the governed research evidence programme. Apply common attribution, provenance, identity accuracy, correction and accessibility measures, with separate denominators and context-specific narrative indicators. For McLoughlin.world, assess author-attributed concept retrieval and canonical identifier resolution; for Rollo's World, assess family-authorised narrative retrieval and item-level provenance. Do not pool incompatible measures or infer causation. Record release version, query conditions, evidence date and review status. Existing glossary terms remain source-owned; mappings are candidate analytical references, not equivalence assertions or automatic harm determinations.
 
 Cite Sarah Ailish McLoughlin, Strategic Self-Advocacy Ontology, v0.1.0 (2026-07-29), using its source citation record. Knowledge licence CC BY 4.0 does not establish a software or third-party licence. Ateisha Rollason and Teish the Bird Publications retain independent family/archive authority. No cross-visibility dependency or automatic synchronisation. Live publication and comparative empirical results have not been independently tested by this integration.
 
