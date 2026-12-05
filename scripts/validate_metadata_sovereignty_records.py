@@ -45,7 +45,7 @@ def validate_record(record: Any, source: Path) -> list[str]:
     if not isinstance(record_id, str) or not re.fullmatch(r"msr:[a-z0-9][a-z0-9._:-]+", record_id):
         errors.append(f"{source}: record_id must use the msr: identifier pattern")
 
-    if record["record_type"] not in RECORD_TYPES:
+    if not isinstance(record["record_type"], str) or record["record_type"] not in RECORD_TYPES:
         errors.append(f"{source}: unsupported record_type {record['record_type']!r}")
 
     if not isinstance(record["title"], str) or len(record["title"].strip()) < 3:
@@ -71,12 +71,14 @@ def validate_record(record: Any, source: Path) -> list[str]:
         if not isinstance(references, list) or not references:
             errors.append(f"{source}.provenance: source_references must contain at least one reference")
 
+    publication_value = record["publication"]
+    publication_status = publication_value.get("status") if isinstance(publication_value, dict) else None
     consent = record["consent"]
     if not isinstance(consent, dict):
         errors.append(f"{source}: consent must be an object")
     else:
         require_fields(consent, {"status", "scope"}, f"{source}.consent", errors)
-        if consent.get("status") == "withdrawn" and record["publication"].get("status") in {"approved", "published"}:
+        if consent.get("status") == "withdrawn" and publication_status in ("approved", "published"):
             errors.append(f"{source}: withdrawn consent cannot coexist with approved or published status")
 
     accessibility = record["accessibility"]
@@ -99,7 +101,7 @@ def validate_record(record: Any, source: Path) -> list[str]:
         errors.append(f"{source}: human_review must be an object")
     else:
         require_fields(review, {"required", "status"}, f"{source}.human_review", errors)
-        if review.get("required") is True and record["publication"].get("status") in {"approved", "published"}:
+        if review.get("required") is True and publication_status in ("approved", "published"):
             if review.get("status") != "approved":
                 errors.append(f"{source}: approved or published records requiring review must have approved human review")
 
@@ -108,7 +110,7 @@ def validate_record(record: Any, source: Path) -> list[str]:
         errors.append(f"{source}: publication must be an object")
     else:
         require_fields(publication, {"status", "authority"}, f"{source}.publication", errors)
-        if publication.get("authority") == "not_authorised" and publication.get("status") in {"approved", "published"}:
+        if publication.get("authority") == "not_authorised" and publication.get("status") in ("approved", "published"):
             errors.append(f"{source}: publication is approved or published without publication authority")
 
     integrity = record["integrity"]
