@@ -128,6 +128,10 @@ Key themes include:
 
 The project investigates **how AI can support these goals while maintaining strong ethical safeguards**. The intended pattern is human-led, metadata-first, and accessibility-aware.
 
+## Real-world implementations and applied research
+
+[Rollo’s World — Integrated Heritage Archive](https://github.com/EduLinked-Pty-Ltd/Rollos-World-Integrated-Heritage-Archive) is a family-led cultural heritage implementation of Metadata Sovereignty research through Margins and Voices. Archive owner and lead: Ateisha Rollason; publisher: Teish the Bird Publications. EduLinked provides technical and accessibility enablement. The implementation SHALL preserve family authorship, provenance and narrative sovereignty without transferring authority to the research repository. See [implementation case study](02_background_research/case-studies.md#rollos-world--integrated-heritage-archive). Technical conformance and measured impact are not yet established.
+
 ## Operational Baseline
 
 The repository now includes a version 0.1 machine-operable metadata sovereignty contract. Research records can declare authorship, provenance, consent, accessibility, AI permissions, human review, publication authority, and integrity in structured JSON.

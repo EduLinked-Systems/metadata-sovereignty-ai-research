@@ -1,0 +1,62 @@
+{
+  "contract_version": "0.1.0",
+  "record_id": "msr:evidence.rollos-world-implementation",
+  "record_type": "evidence",
+  "title": "Rollo’s World applied metadata sovereignty implementation",
+  "description": "Research-to-implementation relationship through Margins and Voices. Archive owner Ateisha Rollason, publisher Teish the Bird Publications; no transfer of authority. Technical conformance and impact unverified.",
+  "created": "2026-12-05",
+  "authorship": {
+    "primary_author": "EduLinked Pty Ltd (case-study documentation; AI-assisted draft)",
+    "organisation": "EduLinked Pty Ltd"
+  },
+  "provenance": {
+    "source_type": "compiled",
+    "source_references": [
+      "https://github.com/EduLinked-Pty-Ltd/Rollos-World-Integrated-Heritage-Archive/blob/main/README.md",
+      "https://github.com/EduLinked-Pty-Ltd/Rollos-World-Integrated-Heritage-Archive",
+      "https://github.com/EduLinked-Systems/metadata-sovereignty-ai-research/blob/main/README.md"
+    ],
+    "derivation_status": "ai_assisted"
+  },
+  "consent": {
+    "status": "unknown",
+    "scope": [],
+    "notes": "Public repository references only; no participant consent or reuse permission inferred."
+  },
+  "accessibility": {
+    "status": "not_assessed",
+    "formats": [
+      "standard"
+    ]
+  },
+  "ai_permissions": {
+    "summarise": false,
+    "translate": false,
+    "accessibility_transform": false,
+    "derive": false,
+    "training": false,
+    "commercial_use": false,
+    "citation_required": true
+  },
+  "human_review": {
+    "required": true,
+    "status": "not_started"
+  },
+  "evidence": {
+    "evidence_level": "exploratory"
+  },
+  "publication": {
+    "status": "draft",
+    "authority": "human_required"
+  },
+  "integrity": {
+    "version": "0.1.0",
+    "content_hash_status": "not_recorded"
+  },
+  "governance": {
+    "policy_references": [
+      "METADATA_TEMPLATE.md"
+    ],
+    "sensitivity": "public"
+  }
+}
