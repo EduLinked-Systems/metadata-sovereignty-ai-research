@@ -6,3 +6,36 @@ Readability level
 Transparency of AI outputs  
 Accessibility compliance  
 Accuracy of authorship tracking
+
+
+## Longitudinal applied research protocol (candidate, 2026-12-05)
+
+Research anchor: [MR3-RD-METADATA-SOVEREIGNTY-001](https://github.com/Sarah-Ailish-McLoughlin/Machine-Readable-Research-Repository-MR-/blob/main/research-discovery/requests/metadata-sovereignty.json). Reuse its quarterly research monitoring and human-review boundary; this protocol is not a new evidence intake system.
+
+Implementation anchor: [Rollo's World case study](../02_background_research/case-studies.md#rollos-world--integrated-heritage-archive). Family authority and item-level rights remain with the source owners. The research repository does not acquire publication, commercial or product authority.
+
+### Measurement
+
+| Indicator | Reproducible measure | Evidence and limitation |
+| --- | --- | --- |
+| Attribution | Correct creator-attributed eligible records / reviewed eligible records | Compare source-authorised attribution; unknown authorship separately counted |
+| Provenance | Records with resolvable source and derivation / reviewed records | Link resolution alone does not prove authenticity |
+| Narrative representation | Family-authorised narrative results / inspected organic results in fixed top-N | Record query, engine, date, locale, device and N; distinguish third-party mentions from family voice |
+| Identity accuracy | Confirmed erroneous conflations / reviewed identity-bearing results | Human adjudication required; retain ambiguous cases separately |
+| Correction agency | Accepted corrections / submitted eligible corrections; elapsed days | Source-owned correction receipts; no inferred acceptance |
+| Accessibility | Human/AT verified access requirements / applicable requirements | Reuse Core accessibility lifecycle; format availability is not verification |
+| Economic participation | Documented attributable enquiries, licensing offers and realised receipts, separately | Private source-owned evidence only; no implied entitlement, causality or revenue |
+
+Use the existing [minority erasure taxonomy](../minority-erasure/taxonomy.json) without modifying its controlled vocabulary: authorship_erasure for attribution; context_erasure and translation_erasure for narrative distortion; metadata_erasure for provenance gaps; consent_erasure for unauthorised reuse; accessibility_erasure for missing supports; institutional_reframing for displacement of author authority. These are candidate review mappings, not automatic harm findings.
+
+### Baseline and follow-up
+
+Retain the original pre-intervention search capture in its authorised evidence store; do not publish raw captures or personal testimony without approval. Baseline numerical values and capture conditions remain unknown until source verification. Repeat comparable queries approximately quarterly, retain dated evidence, report absolute counts and denominators, and distinguish search ranking changes from actual participation and economic outcomes. Record confounders including indexing delays, platform changes, publicity and personalisation. No causal claim from a single before/after comparison.
+
+### Interoperability and verification
+
+Candidate mappings for review: W3C PROV for derivation and agents; Dublin Core for creator/source/rights; DataCite for research citation; ORCID for verified researcher identity where applicable; Schema.org for public discovery; SPDX for explicit applicable licences. These are mapping hypotheses, not conformance or permission declarations. Reuse the existing [record contract and validator](../docs/MACHINE_OPERABLE_RESEARCH_SYSTEM.md); validate structure, resolve citations, check source identity and obtain authorised human review separately. Never equate validation with consent or publication approval.
+
+### Federated consumption
+
+MR3 owns research evidence; implementation owners own archival evidence and rights; existing Core and Pilots controls should consume approved measurement definitions by reference, not duplicate evidence. Public dissemination may report reviewed aggregate findings and cite approved sources only. No private product dependency, automatic cross-visibility sync or protected schema change is authorised by this protocol.
