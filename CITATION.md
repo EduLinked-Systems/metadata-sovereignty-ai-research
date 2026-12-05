@@ -97,3 +97,10 @@ Metadata Sovereignty Alliance (EduLinked Pty Ltd).
 Metadata Sovereignty AI Research Repository.  
 GitHub.  
 https://github.com/[repository-url]
+
+
+## Applied implementation citation
+
+Rollason, Ateisha. *Rollo’s World — Integrated Heritage Archive*. Teish the Bird Publications. https://github.com/EduLinked-Pty-Ltd/Rollos-World-Integrated-Heritage-Archive
+
+Cite the research repository separately as Metadata Sovereignty Alliance (EduLinked Pty Ltd), *Metadata Sovereignty AI Research Repository*, https://github.com/EduLinked-Systems/metadata-sovereignty-ai-research. Individual research and original creative contributors SHALL receive their own attribution. Hosting does not confer authorship.
