@@ -4,6 +4,8 @@
 
 This document defines how the repository `METADATA_TEMPLATE.md` fields map to established metadata and provenance standards (Dublin Core / DCTERMS, PROV-O, PREMIS). It also provides practical JSON-LD and PROV-O examples, implementation notes, and a short checklist students should satisfy before submitting schemas or example records.
 
+> **Research-record contract boundary:** The fields and examples below describe the metadata-template mapping, not the [version 0.1 research-record contract](../docs/MACHINE_OPERABLE_RESEARCH_SYSTEM.md). Use that contract and its schema for governed research records; do not assume these names or values map directly to it. The examples do not establish consent or publication approval.
+
 **Intended location:** `/03_metadata-standards/STANDARDS_MAPPING.md`  
 **Companion files recommended:** `/03_metadata-standards/CONTROLLED_VOCABULARIES.md` and `/example_records/ssa_case_jsonld_example.jsonld`.
 
@@ -114,3 +116,4 @@ Use JSON-LD for web-friendly serialisation and RAG ingestion. This minimal examp
     }
   }
 }
+```
