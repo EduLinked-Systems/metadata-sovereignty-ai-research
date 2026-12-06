@@ -1,5 +1,7 @@
 # CONTROLLED_VOCABULARIES.md
 
+> **Research-record contract boundary:** This vocabulary describes the metadata-standards model below. It is not a substitute for the [version 0.1 research-record contract](../docs/MACHINE_OPERABLE_RESEARCH_SYSTEM.md) or its schema; field names and values are not interchangeable without a reviewed mapping. A sanitisation label alone does not authorise public release. Human review remains required.
+
 This file defines the canonical controlled vocabularies used by the Metadata Sovereignty Alliance (msa) metadata schema. Publish this file alongside `STANDARDS_MAPPING.md`. Use these vocabularies for validation, UI dropdowns, and JSON-LD URIs when programmatic validation is required.
 
 **Namespace suggestion (example):** `https://example.org/msa/vocab#`  
@@ -13,6 +15,7 @@ This file defines the canonical controlled vocabularies used by the Metadata Sov
 - **Programmatic / JSON-LD usage:** prefer full term URIs, for example:
   ```json
   "msa:consentStatus": "https://example.org/msa/vocab#granted"
+  ```
 
 and include the vocabulary namespace in @context when compacting.
 
