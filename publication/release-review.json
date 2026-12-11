@@ -1,0 +1,35 @@
+{
+  "work": "Metadata Sovereignty AI Research Repository",
+  "repository": "https://github.com/EduLinked-Systems/metadata-sovereignty-ai-research",
+  "source_commit": "cd1020c2bb0946cbb638b595691187299deda033",
+  "state": "draft_review",
+  "release_approved": false,
+  "source_references": [
+    {
+      "label": "Public summary",
+      "path": "public_summary.md"
+    },
+    {
+      "label": "Project contributors register",
+      "path": "AUTHORS.md"
+    },
+    {
+      "label": "Client and prior research credits",
+      "path": "PEOPLE_AND_LINKS.md"
+    },
+    {
+      "label": "Existing v0.1.0 release",
+      "path": "https://github.com/EduLinked-Systems/metadata-sovereignty-ai-research/releases/tag/v0.1.0"
+    },
+    {
+      "label": "Repository licence",
+      "path": "LICENSE"
+    },
+    {
+      "label": "Disclosure and sanitisation guidance",
+      "path": "SANITISATION_GUIDE.md"
+    }
+  ],
+  "rights_scope": "The repository carries a CC BY 4.0 notice. Confirm item-level ownership and conditions before using it for an archive. Team 7 is credited in the public summary for the strategy. Sarah Ailish McLoughlin is separately credited for supervision and her prior research.",
+  "release_conditions": "Confirm the preferred team name, individual creator credits where required, and the exact archive scope. Preserve the historical v0.1.0 release."
+}
