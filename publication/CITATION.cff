@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite this strategy summary with the team credit and cite original research and individual contributions separately."
+title: "Metadata Sovereignty AI Research Repository — Public Strategy Summary"
+type: dataset
+authors:
+  - name: "USyd Applied Engineering — March 2026 — Team 7"
+repository-code: "https://github.com/EduLinked-Systems/metadata-sovereignty-ai-research"
+abstract: "This student consulting project explores a metadata-first approach to responsible AI for survivor-created records. Its public research materials address provenance, authorship, consent, accessibility and human oversight. The public summary describes a draft ethical AI strategy and a staged implementation roadmap."

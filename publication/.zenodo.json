@@ -1,0 +1,18 @@
+{
+  "title": "Metadata Sovereignty AI Research Repository — Public Strategy Summary",
+  "description": "This student consulting project explores a metadata-first approach to responsible AI for survivor-created records. Its public research materials address provenance, authorship, consent, accessibility and human oversight. The public summary describes a draft ethical AI strategy and a staged implementation roadmap.",
+  "upload_type": "publication",
+  "creators": [
+    {
+      "name": "USyd Applied Engineering — March 2026 — Team 7"
+    }
+  ],
+  "publication_type": "report",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/EduLinked-Systems/metadata-sovereignty-ai-research",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
