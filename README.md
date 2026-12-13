@@ -9,6 +9,20 @@ Location: Brisbane, Australia
 Contact: founder@edulinked.com.au  
 Website: https://www.edulinked.com.au
 
+## Public research quick start
+
+This repository contains an independently usable research prototype for preserving authorship, provenance, consent and human authority when AI processes knowledge.
+
+- **Inspect:** [version 0.1 JSON Schema](schemas/metadata-sovereignty-research-record.schema.json) and [reference record](examples/research-record.valid.json).
+- **Try:** from the repository root, run `python scripts/validate_metadata_sovereignty_records.py examples/research-record.valid.json`. The example contains no participant data. The validator checks declared governance consistency, not the truth of a claim or actual consent.
+- **Understand:** [implementation and limitations](docs/MACHINE_OPERABLE_RESEARCH_SYSTEM.md).
+- **Explore community application:** [Rollo's World](https://github.com/EduLinked-Pty-Ltd/Rollos-World-Integrated-Heritage-Archive), led by Ateisha Rollason, Teish the Bird Publications, with EduLinked technical support. Measured impact and technical conformance are not established.
+- **Explore related public vocabulary:** [McLoughlin.World datasets](https://www.mcloughlin.world/datasets/). This is a related public resource, not a declared runtime dependency or schema equivalence.
+
+For citation, identify the specific file, its named authors or contributors, and the Git commit or version consulted. The repository's [CC BY 4.0 licence](LICENSE) requires attribution and identification of changes; it does not establish consent to use personal data or override rights in third-party materials. Preserve record-level permission declarations and seek clarification where rights are uncertain.
+
+Nontechnical contributors can use the contact above to ask about accessible participation or report corrections without requiring a GitHub account. Do not include personal or restricted records in public issues.
+
 ## Start Here
 
 New contributors should begin with these canonical orientation files:
