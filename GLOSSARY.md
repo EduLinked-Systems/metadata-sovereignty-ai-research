@@ -161,10 +161,9 @@ Typical stages include:
 
 An AI architecture where language models generate responses using external knowledge sources rather than relying solely on training data.
 
-RAG systems help improve:
+Retrieval can provide relevant source material and support source traceability when provenance is recorded. It does not guarantee that an answer is accurate, that a citation supports a claim, or that use of a source is authorised. Generated synthesis should be distinguishable from source text, and claims and citations need human checking appropriate to their use.
 
-• factual accuracy  
-• traceability of information sources.
+For the project's conditions on authorised source access, auditable sources, provenance, and human governance, see [AI Boundaries: Retrieval-based systems](AI_BOUNDARIES_PUBLIC.md#retrieval-based-systems).
 
 ---
 
